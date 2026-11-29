@@ -1560,69 +1560,63 @@
     "is_weekend": false
   },
   {
-    "id": 415,
-    "cgm_id": "A49",
-    "direction": 292,
-    "is_weekend": true
-  },
-  {
-    "id": 416,
-    "cgm_id": "A49",
-    "direction": 293,
-    "is_weekend": true
-  },
-  {
     "id": 417,
-    "cgm_id": "A49",
+    "cgm_id": "TM50",
     "direction": 293,
+    "is_weekend": false
+  },
+  {
+    "id": 418,
+    "cgm_id": "TM50",
+    "direction": 295,
     "is_weekend": false
   },
   {
     "id": 419,
     "cgm_id": "A49",
-    "direction": 294,
+    "direction": 296,
     "is_weekend": true
   },
   {
     "id": 420,
+    "cgm_id": "A49",
+    "direction": 297,
+    "is_weekend": true
+  },
+  {
+    "id": 421,
+    "cgm_id": "A49",
+    "direction": 297,
+    "is_weekend": false
+  },
+  {
+    "id": 423,
+    "cgm_id": "A49",
+    "direction": 298,
+    "is_weekend": true
+  },
+  {
+    "id": 424,
     "cgm_id": "A270",
     "direction": 281,
     "is_weekend": false
   },
   {
-    "id": 425,
-    "cgm_id": "TM32",
-    "direction": 297,
-    "is_weekend": true
-  },
-  {
-    "id": 427,
-    "cgm_id": "TM32",
-    "direction": 295,
-    "is_weekend": true
-  },
-  {
-    "id": 428,
-    "cgm_id": "A270",
-    "direction": 282,
-    "is_weekend": false
-  },
-  {
     "id": 429,
-    "cgm_id": "A49",
+    "cgm_id": "TM32",
     "direction": 301,
-    "is_weekend": false
+    "is_weekend": true
   },
   {
     "id": 431,
-    "cgm_id": "A167",
-    "direction": 303,
-    "is_weekend": false
+    "cgm_id": "TM32",
+    "direction": 299,
+    "is_weekend": true
   },
   {
     "id": 432,
-    "cgm_id": "A167",
-    "direction": 302,
+    "cgm_id": "A270",
+    "direction": 282,
     "is_weekend": false
   },
   {
@@ -1632,988 +1626,994 @@
     "is_weekend": false
   },
   {
-    "id": 434,
-    "cgm_id": "A49",
-    "direction": 301,
-    "is_weekend": true
-  },
-  {
     "id": 435,
-    "cgm_id": "A49",
-    "direction": 294,
+    "cgm_id": "A167",
+    "direction": 307,
     "is_weekend": false
   },
   {
     "id": 436,
+    "cgm_id": "A167",
+    "direction": 306,
+    "is_weekend": false
+  },
+  {
+    "id": 437,
+    "cgm_id": "A49",
+    "direction": 309,
+    "is_weekend": false
+  },
+  {
+    "id": 438,
     "cgm_id": "A49",
     "direction": 305,
     "is_weekend": true
   },
   {
-    "id": 437,
+    "id": 439,
     "cgm_id": "A49",
-    "direction": 292,
+    "direction": 298,
     "is_weekend": false
   },
   {
     "id": 440,
-    "cgm_id": "A28",
-    "direction": 308,
-    "is_weekend": false
+    "cgm_id": "A49",
+    "direction": 309,
+    "is_weekend": true
   },
   {
     "id": 441,
+    "cgm_id": "A49",
+    "direction": 296,
+    "is_weekend": false
+  },
+  {
+    "id": 444,
+    "cgm_id": "A28",
+    "direction": 312,
+    "is_weekend": false
+  },
+  {
+    "id": 445,
     "cgm_id": "A267",
     "direction": 284,
     "is_weekend": true
   },
   {
-    "id": 442,
+    "id": 446,
     "cgm_id": "A46",
     "direction": 289,
     "is_weekend": false
   },
   {
-    "id": 445,
+    "id": 449,
     "cgm_id": "A28",
-    "direction": 307,
-    "is_weekend": false
-  },
-  {
-    "id": 446,
-    "cgm_id": "A277",
     "direction": 311,
-    "is_weekend": true
-  },
-  {
-    "id": 447,
-    "cgm_id": "A271",
-    "direction": 314,
     "is_weekend": false
   },
   {
-    "id": 448,
+    "id": 450,
     "cgm_id": "A277",
-    "direction": 310,
+    "direction": 315,
     "is_weekend": true
   },
   {
     "id": 451,
-    "cgm_id": "A277",
-    "direction": 310,
+    "cgm_id": "A271",
+    "direction": 318,
     "is_weekend": false
   },
   {
     "id": 452,
-    "cgm_id": "A99",
-    "direction": 316,
+    "cgm_id": "A277",
+    "direction": 314,
+    "is_weekend": true
+  },
+  {
+    "id": 455,
+    "cgm_id": "A277",
+    "direction": 314,
     "is_weekend": false
   },
   {
-    "id": 453,
+    "id": 456,
+    "cgm_id": "A99",
+    "direction": 320,
+    "is_weekend": false
+  },
+  {
+    "id": 457,
     "cgm_id": "A99",
     "direction": 262,
     "is_weekend": false
   },
   {
-    "id": 454,
+    "id": 458,
     "cgm_id": "A277",
-    "direction": 311,
+    "direction": 315,
     "is_weekend": false
   },
   {
-    "id": 455,
+    "id": 459,
     "cgm_id": "A276",
     "direction": 285,
     "is_weekend": true
   },
   {
-    "id": 456,
-    "cgm_id": "A278",
-    "direction": 317,
-    "is_weekend": false
-  },
-  {
-    "id": 457,
-    "cgm_id": "A278",
-    "direction": 317,
-    "is_weekend": true
-  },
-  {
     "id": 460,
-    "cgm_id": "TM25",
-    "direction": 319,
+    "cgm_id": "A278",
+    "direction": 321,
     "is_weekend": false
   },
   {
     "id": 461,
+    "cgm_id": "A278",
+    "direction": 321,
+    "is_weekend": true
+  },
+  {
+    "id": 464,
     "cgm_id": "TM25",
-    "direction": 318,
+    "direction": 323,
     "is_weekend": false
   },
   {
-    "id": 462,
+    "id": 465,
+    "cgm_id": "TM25",
+    "direction": 322,
+    "is_weekend": false
+  },
+  {
+    "id": 466,
     "cgm_id": "A91",
     "direction": 205,
     "is_weekend": false
   },
   {
-    "id": 463,
+    "id": 467,
     "cgm_id": "A91",
     "direction": 206,
     "is_weekend": false
   },
   {
-    "id": 464,
+    "id": 468,
     "cgm_id": "TB41",
-    "direction": 322,
+    "direction": 326,
     "is_weekend": false
   },
   {
-    "id": 465,
+    "id": 469,
     "cgm_id": "TB41",
-    "direction": 322,
+    "direction": 326,
     "is_weekend": true
   },
   {
-    "id": 469,
+    "id": 473,
     "cgm_id": "TM30",
     "direction": 207,
     "is_weekend": true
   },
   {
-    "id": 470,
+    "id": 474,
     "cgm_id": "A80",
-    "direction": 323,
+    "direction": 327,
     "is_weekend": false
   },
   {
-    "id": 471,
+    "id": 475,
     "cgm_id": "A80",
-    "direction": 324,
+    "direction": 328,
     "is_weekend": false
   },
   {
-    "id": 476,
+    "id": 480,
     "cgm_id": "TM23",
-    "direction": 325,
+    "direction": 329,
     "is_weekend": true
   },
   {
-    "id": 477,
+    "id": 481,
     "cgm_id": "TM23",
     "direction": 70,
     "is_weekend": true
   },
   {
-    "id": 478,
+    "id": 482,
     "cgm_id": "A42",
-    "direction": 329,
+    "direction": 333,
     "is_weekend": false
   },
   {
-    "id": 479,
+    "id": 483,
     "cgm_id": "A42",
-    "direction": 330,
+    "direction": 334,
     "is_weekend": false
   },
   {
-    "id": 485,
+    "id": 489,
     "cgm_id": "A81",
     "direction": 274,
     "is_weekend": true
   },
   {
-    "id": 486,
+    "id": 490,
     "cgm_id": "A81",
     "direction": 273,
     "is_weekend": true
   },
   {
-    "id": 488,
+    "id": 492,
     "cgm_id": "TB2",
     "direction": 60,
     "is_weekend": false
   },
   {
-    "id": 489,
-    "cgm_id": "A269",
-    "direction": 335,
-    "is_weekend": true
-  },
-  {
-    "id": 490,
-    "cgm_id": "TM28",
-    "direction": 332,
-    "is_weekend": false
-  },
-  {
-    "id": 491,
-    "cgm_id": "A269",
-    "direction": 337,
-    "is_weekend": true
-  },
-  {
-    "id": 492,
-    "cgm_id": "TM28",
-    "direction": 331,
-    "is_weekend": false
-  },
-  {
     "id": 493,
-    "cgm_id": "A259",
+    "cgm_id": "A269",
     "direction": 339,
     "is_weekend": true
   },
   {
     "id": 494,
-    "cgm_id": "A100",
-    "direction": 340,
+    "cgm_id": "TM28",
+    "direction": 336,
     "is_weekend": false
   },
   {
     "id": 495,
-    "cgm_id": "TB2",
-    "direction": 61,
+    "cgm_id": "A269",
+    "direction": 341,
+    "is_weekend": true
+  },
+  {
+    "id": 496,
+    "cgm_id": "TM28",
+    "direction": 335,
     "is_weekend": false
   },
   {
     "id": 497,
-    "cgm_id": "A269",
-    "direction": 342,
+    "cgm_id": "A259",
+    "direction": 343,
     "is_weekend": true
   },
   {
     "id": 498,
-    "cgm_id": "A84",
-    "direction": 31,
-    "is_weekend": false
-  },
-  {
-    "id": 500,
-    "cgm_id": "A84",
-    "direction": 28,
-    "is_weekend": false
-  },
-  {
-    "id": 502,
     "cgm_id": "A100",
     "direction": 344,
     "is_weekend": false
   },
   {
-    "id": 504,
-    "cgm_id": "A48",
-    "direction": 343,
+    "id": 499,
+    "cgm_id": "TB2",
+    "direction": 61,
     "is_weekend": false
   },
   {
-    "id": 505,
+    "id": 501,
     "cgm_id": "A269",
-    "direction": 337,
+    "direction": 346,
+    "is_weekend": true
+  },
+  {
+    "id": 502,
+    "cgm_id": "A84",
+    "direction": 31,
+    "is_weekend": false
+  },
+  {
+    "id": 504,
+    "cgm_id": "A84",
+    "direction": 28,
     "is_weekend": false
   },
   {
     "id": 506,
-    "cgm_id": "A269",
-    "direction": 342,
+    "cgm_id": "A100",
+    "direction": 348,
     "is_weekend": false
   },
   {
-    "id": 507,
+    "id": 508,
+    "cgm_id": "A48",
+    "direction": 347,
+    "is_weekend": false
+  },
+  {
+    "id": 509,
+    "cgm_id": "A269",
+    "direction": 341,
+    "is_weekend": false
+  },
+  {
+    "id": 510,
     "cgm_id": "A269",
     "direction": 346,
     "is_weekend": false
   },
   {
-    "id": 508,
-    "cgm_id": "A269",
-    "direction": 347,
-    "is_weekend": false
-  },
-  {
     "id": 511,
-    "cgm_id": "TM25",
-    "direction": 319,
-    "is_weekend": true
-  },
-  {
-    "id": 512,
-    "cgm_id": "TM25",
-    "direction": 318,
-    "is_weekend": true
-  },
-  {
-    "id": 516,
-    "cgm_id": "A26",
-    "direction": 348,
-    "is_weekend": true
-  },
-  {
-    "id": 517,
-    "cgm_id": "A104",
-    "direction": 349,
-    "is_weekend": false
-  },
-  {
-    "id": 518,
-    "cgm_id": "A104",
+    "cgm_id": "A269",
     "direction": 350,
     "is_weekend": false
   },
   {
-    "id": 520,
-    "cgm_id": "A48",
-    "direction": 343,
-    "is_weekend": true
-  },
-  {
-    "id": 521,
-    "cgm_id": "TB35",
+    "id": 512,
+    "cgm_id": "A269",
     "direction": 351,
     "is_weekend": false
   },
   {
-    "id": 523,
-    "cgm_id": "TB35",
+    "id": 515,
+    "cgm_id": "TM25",
+    "direction": 323,
+    "is_weekend": true
+  },
+  {
+    "id": 516,
+    "cgm_id": "TM25",
+    "direction": 322,
+    "is_weekend": true
+  },
+  {
+    "id": 520,
+    "cgm_id": "A26",
     "direction": 352,
+    "is_weekend": true
+  },
+  {
+    "id": 521,
+    "cgm_id": "A104",
+    "direction": 353,
     "is_weekend": false
   },
   {
-    "id": 524,
-    "cgm_id": "A242",
+    "id": 522,
+    "cgm_id": "A104",
     "direction": 354,
     "is_weekend": false
   },
   {
+    "id": 524,
+    "cgm_id": "A48",
+    "direction": 347,
+    "is_weekend": true
+  },
+  {
     "id": 525,
+    "cgm_id": "TB35",
+    "direction": 355,
+    "is_weekend": false
+  },
+  {
+    "id": 527,
+    "cgm_id": "TB35",
+    "direction": 356,
+    "is_weekend": false
+  },
+  {
+    "id": 528,
+    "cgm_id": "A242",
+    "direction": 358,
+    "is_weekend": false
+  },
+  {
+    "id": 529,
     "cgm_id": "TM30",
     "direction": 208,
     "is_weekend": true
   },
   {
-    "id": 532,
-    "cgm_id": "A50",
-    "direction": 359,
-    "is_weekend": true
-  },
-  {
-    "id": 535,
-    "cgm_id": "A50",
-    "direction": 359,
-    "is_weekend": false
-  },
-  {
     "id": 536,
-    "cgm_id": "TB4",
-    "direction": 148,
-    "is_weekend": true
-  },
-  {
-    "id": 537,
     "cgm_id": "A50",
-    "direction": 362,
+    "direction": 363,
     "is_weekend": true
   },
   {
     "id": 539,
     "cgm_id": "A50",
-    "direction": 362,
+    "direction": 363,
     "is_weekend": false
   },
   {
     "id": 540,
-    "cgm_id": "TM40",
-    "direction": 357,
-    "is_weekend": false
+    "cgm_id": "TB4",
+    "direction": 148,
+    "is_weekend": true
   },
   {
     "id": 541,
-    "cgm_id": "TM40",
-    "direction": 355,
+    "cgm_id": "A50",
+    "direction": 366,
+    "is_weekend": true
+  },
+  {
+    "id": 543,
+    "cgm_id": "A50",
+    "direction": 366,
     "is_weekend": false
   },
   {
-    "id": 546,
+    "id": 544,
+    "cgm_id": "TM40",
+    "direction": 361,
+    "is_weekend": false
+  },
+  {
+    "id": 545,
+    "cgm_id": "TM40",
+    "direction": 359,
+    "is_weekend": false
+  },
+  {
+    "id": 550,
     "cgm_id": "TB4",
     "direction": 147,
     "is_weekend": true
   },
   {
-    "id": 547,
+    "id": 551,
     "cgm_id": "TM29",
     "direction": 41,
     "is_weekend": true
   },
   {
-    "id": 548,
+    "id": 552,
     "cgm_id": "TM32",
-    "direction": 297,
+    "direction": 301,
     "is_weekend": false
   },
   {
-    "id": 549,
+    "id": 553,
     "cgm_id": "TM29",
     "direction": 43,
     "is_weekend": true
   },
   {
-    "id": 550,
-    "cgm_id": "A54",
-    "direction": 367,
-    "is_weekend": false
-  },
-  {
-    "id": 552,
-    "cgm_id": "TM32",
-    "direction": 295,
-    "is_weekend": false
-  },
-  {
     "id": 554,
+    "cgm_id": "A54",
+    "direction": 371,
+    "is_weekend": false
+  },
+  {
+    "id": 556,
+    "cgm_id": "TM32",
+    "direction": 299,
+    "is_weekend": false
+  },
+  {
+    "id": 558,
     "cgm_id": "TB1",
     "direction": 62,
     "is_weekend": false
   },
   {
-    "id": 555,
+    "id": 559,
     "cgm_id": "A54",
-    "direction": 368,
-    "is_weekend": false
-  },
-  {
-    "id": 556,
-    "cgm_id": "A106",
-    "direction": 371,
+    "direction": 372,
     "is_weekend": false
   },
   {
     "id": 560,
     "cgm_id": "A106",
-    "direction": 372,
+    "direction": 375,
     "is_weekend": false
   },
   {
-    "id": 561,
-    "cgm_id": "A104",
-    "direction": 350,
-    "is_weekend": true
-  },
-  {
-    "id": 562,
-    "cgm_id": "TB3",
-    "direction": 374,
-    "is_weekend": true
-  },
-  {
-    "id": 563,
-    "cgm_id": "TB3",
-    "direction": 373,
-    "is_weekend": true
-  },
-  {
     "id": 564,
+    "cgm_id": "A106",
+    "direction": 376,
+    "is_weekend": false
+  },
+  {
+    "id": 565,
+    "cgm_id": "A104",
+    "direction": 354,
+    "is_weekend": true
+  },
+  {
+    "id": 566,
     "cgm_id": "TB3",
     "direction": 378,
     "is_weekend": true
   },
   {
     "id": 567,
-    "cgm_id": "A26",
-    "direction": 379,
+    "cgm_id": "TB3",
+    "direction": 377,
     "is_weekend": true
   },
   {
     "id": 568,
+    "cgm_id": "TB3",
+    "direction": 382,
+    "is_weekend": true
+  },
+  {
+    "id": 571,
+    "cgm_id": "A26",
+    "direction": 383,
+    "is_weekend": true
+  },
+  {
+    "id": 572,
     "cgm_id": "A61",
     "direction": 48,
     "is_weekend": false
   },
   {
-    "id": 570,
+    "id": 574,
     "cgm_id": "A27",
-    "direction": 381,
+    "direction": 385,
     "is_weekend": true
   },
   {
-    "id": 572,
+    "id": 576,
     "cgm_id": "A98",
     "direction": 177,
     "is_weekend": true
   },
   {
-    "id": 573,
+    "id": 577,
     "cgm_id": "A98",
     "direction": 176,
     "is_weekend": true
   },
   {
-    "id": 574,
-    "cgm_id": "A227",
-    "direction": 383,
-    "is_weekend": false
-  },
-  {
-    "id": 575,
-    "cgm_id": "A227",
-    "direction": 384,
-    "is_weekend": true
-  },
-  {
-    "id": 576,
-    "cgm_id": "A227",
-    "direction": 384,
-    "is_weekend": false
-  },
-  {
-    "id": 577,
-    "cgm_id": "A227",
-    "direction": 383,
-    "is_weekend": true
-  },
-  {
     "id": 578,
+    "cgm_id": "A227",
+    "direction": 387,
+    "is_weekend": false
+  },
+  {
+    "id": 579,
+    "cgm_id": "A227",
+    "direction": 388,
+    "is_weekend": true
+  },
+  {
+    "id": 580,
+    "cgm_id": "A227",
+    "direction": 388,
+    "is_weekend": false
+  },
+  {
+    "id": 581,
+    "cgm_id": "A227",
+    "direction": 387,
+    "is_weekend": true
+  },
+  {
+    "id": 582,
     "cgm_id": "A220",
     "direction": 279,
     "is_weekend": false
   },
   {
-    "id": 579,
+    "id": 583,
     "cgm_id": "A220",
     "direction": 280,
     "is_weekend": false
   },
   {
-    "id": 580,
-    "cgm_id": "A27",
-    "direction": 382,
-    "is_weekend": true
-  },
-  {
-    "id": 581,
+    "id": 584,
     "cgm_id": "A27",
     "direction": 386,
     "is_weekend": true
   },
   {
-    "id": 582,
+    "id": 585,
     "cgm_id": "A27",
-    "direction": 387,
+    "direction": 390,
     "is_weekend": true
   },
   {
-    "id": 583,
-    "cgm_id": "A54",
-    "direction": 367,
-    "is_weekend": true
-  },
-  {
-    "id": 584,
-    "cgm_id": "A54",
-    "direction": 368,
+    "id": 586,
+    "cgm_id": "A27",
+    "direction": 391,
     "is_weekend": true
   },
   {
     "id": 587,
-    "cgm_id": "A226",
-    "direction": 390,
+    "cgm_id": "A54",
+    "direction": 371,
     "is_weekend": true
   },
   {
     "id": 588,
-    "cgm_id": "A52",
-    "direction": 389,
-    "is_weekend": true
-  },
-  {
-    "id": 589,
-    "cgm_id": "A226",
-    "direction": 390,
-    "is_weekend": false
-  },
-  {
-    "id": 590,
-    "cgm_id": "A226",
-    "direction": 392,
+    "cgm_id": "A54",
+    "direction": 372,
     "is_weekend": true
   },
   {
     "id": 591,
     "cgm_id": "A226",
-    "direction": 392,
-    "is_weekend": false
+    "direction": 394,
+    "is_weekend": true
   },
   {
     "id": 592,
+    "cgm_id": "A52",
+    "direction": 393,
+    "is_weekend": true
+  },
+  {
+    "id": 593,
+    "cgm_id": "A226",
+    "direction": 394,
+    "is_weekend": false
+  },
+  {
+    "id": 594,
+    "cgm_id": "A226",
+    "direction": 396,
+    "is_weekend": true
+  },
+  {
+    "id": 595,
+    "cgm_id": "A226",
+    "direction": 396,
+    "is_weekend": false
+  },
+  {
+    "id": 596,
     "cgm_id": "A37",
     "direction": 276,
     "is_weekend": true
   },
   {
-    "id": 594,
+    "id": 598,
     "cgm_id": "A37",
     "direction": 265,
     "is_weekend": true
   },
   {
-    "id": 596,
+    "id": 600,
     "cgm_id": "A27",
-    "direction": 387,
+    "direction": 391,
     "is_weekend": false
   },
   {
-    "id": 598,
+    "id": 602,
     "cgm_id": "A99",
     "direction": 262,
     "is_weekend": true
   },
   {
-    "id": 599,
+    "id": 603,
     "cgm_id": "A99",
     "direction": 260,
     "is_weekend": true
   },
   {
-    "id": 600,
+    "id": 604,
     "cgm_id": "A27",
-    "direction": 381,
+    "direction": 385,
     "is_weekend": false
   },
   {
-    "id": 601,
-    "cgm_id": "A27",
-    "direction": 382,
-    "is_weekend": false
-  },
-  {
-    "id": 602,
+    "id": 605,
     "cgm_id": "A27",
     "direction": 386,
     "is_weekend": false
   },
   {
-    "id": 603,
+    "id": 606,
+    "cgm_id": "A27",
+    "direction": 390,
+    "is_weekend": false
+  },
+  {
+    "id": 607,
     "cgm_id": "A99",
-    "direction": 316,
+    "direction": 320,
     "is_weekend": true
   },
   {
-    "id": 605,
+    "id": 609,
     "cgm_id": "TM55",
     "direction": 121,
     "is_weekend": false
   },
   {
-    "id": 607,
+    "id": 611,
     "cgm_id": "A200",
-    "direction": 395,
+    "direction": 399,
     "is_weekend": false
   },
   {
-    "id": 610,
+    "id": 614,
     "cgm_id": "A43",
-    "direction": 398,
+    "direction": 402,
     "is_weekend": true
   },
   {
-    "id": 611,
+    "id": 615,
     "cgm_id": "A43",
-    "direction": 399,
+    "direction": 403,
     "is_weekend": true
   },
   {
-    "id": 612,
+    "id": 616,
     "cgm_id": "A52",
-    "direction": 388,
+    "direction": 392,
     "is_weekend": true
   },
   {
-    "id": 613,
+    "id": 617,
+    "cgm_id": "A100",
+    "direction": 348,
+    "is_weekend": true
+  },
+  {
+    "id": 618,
     "cgm_id": "A100",
     "direction": 344,
     "is_weekend": true
   },
   {
-    "id": 614,
-    "cgm_id": "A100",
-    "direction": 340,
-    "is_weekend": true
-  },
-  {
-    "id": 615,
+    "id": 619,
     "cgm_id": "A200",
-    "direction": 394,
+    "direction": 398,
     "is_weekend": false
-  },
-  {
-    "id": 616,
-    "cgm_id": "A243",
-    "direction": 402,
-    "is_weekend": false
-  },
-  {
-    "id": 618,
-    "cgm_id": "A85",
-    "direction": 404,
-    "is_weekend": true
   },
   {
     "id": 620,
-    "cgm_id": "A85",
-    "direction": 405,
-    "is_weekend": true
-  },
-  {
-    "id": 622,
-    "cgm_id": "A48",
-    "direction": 403,
+    "cgm_id": "A243",
+    "direction": 406,
     "is_weekend": false
   },
   {
-    "id": 623,
-    "cgm_id": "A48",
-    "direction": 403,
+    "id": 622,
+    "cgm_id": "A85",
+    "direction": 408,
     "is_weekend": true
   },
   {
     "id": 624,
-    "cgm_id": "A104",
-    "direction": 349,
-    "is_weekend": true
-  },
-  {
-    "id": 625,
-    "cgm_id": "A55",
+    "cgm_id": "A85",
     "direction": 409,
     "is_weekend": true
   },
   {
     "id": 626,
-    "cgm_id": "A55",
-    "direction": 410,
+    "cgm_id": "A48",
+    "direction": 407,
+    "is_weekend": false
+  },
+  {
+    "id": 627,
+    "cgm_id": "A48",
+    "direction": 407,
     "is_weekend": true
   },
   {
     "id": 628,
-    "cgm_id": "A6",
-    "direction": 412,
-    "is_weekend": false
+    "cgm_id": "A104",
+    "direction": 353,
+    "is_weekend": true
   },
   {
     "id": 629,
-    "cgm_id": "A6",
-    "direction": 411,
-    "is_weekend": false
+    "cgm_id": "A55",
+    "direction": 413,
+    "is_weekend": true
   },
   {
-    "id": 631,
-    "cgm_id": "A6",
-    "direction": 412,
+    "id": 630,
+    "cgm_id": "A55",
+    "direction": 414,
     "is_weekend": true
   },
   {
     "id": 632,
     "cgm_id": "A6",
-    "direction": 411,
-    "is_weekend": true
+    "direction": 416,
+    "is_weekend": false
   },
   {
-    "id": 634,
-    "cgm_id": "A55",
-    "direction": 409,
+    "id": 633,
+    "cgm_id": "A6",
+    "direction": 415,
     "is_weekend": false
   },
   {
     "id": 635,
+    "cgm_id": "A6",
+    "direction": 416,
+    "is_weekend": true
+  },
+  {
+    "id": 636,
+    "cgm_id": "A6",
+    "direction": 415,
+    "is_weekend": true
+  },
+  {
+    "id": 638,
+    "cgm_id": "A55",
+    "direction": 413,
+    "is_weekend": false
+  },
+  {
+    "id": 639,
     "cgm_id": "A90",
     "direction": 22,
     "is_weekend": true
   },
   {
-    "id": 636,
+    "id": 640,
     "cgm_id": "A90",
     "direction": 21,
     "is_weekend": true
   },
   {
-    "id": 637,
-    "cgm_id": "A55",
-    "direction": 410,
-    "is_weekend": false
-  },
-  {
-    "id": 638,
-    "cgm_id": "A45",
-    "direction": 415,
-    "is_weekend": false
-  },
-  {
-    "id": 639,
-    "cgm_id": "A45",
-    "direction": 416,
-    "is_weekend": false
-  },
-  {
-    "id": 640,
-    "cgm_id": "A87",
-    "direction": 417,
-    "is_weekend": true
-  },
-  {
     "id": 641,
-    "cgm_id": "A87",
-    "direction": 418,
-    "is_weekend": true
+    "cgm_id": "A55",
+    "direction": 414,
+    "is_weekend": false
   },
   {
     "id": 642,
     "cgm_id": "A45",
-    "direction": 416,
-    "is_weekend": true
+    "direction": 419,
+    "is_weekend": false
   },
   {
     "id": 643,
     "cgm_id": "A45",
-    "direction": 415,
-    "is_weekend": true
+    "direction": 420,
+    "is_weekend": false
   },
   {
     "id": 644,
-    "cgm_id": "A42",
-    "direction": 330,
-    "is_weekend": true
-  },
-  {
-    "id": 645,
-    "cgm_id": "A42",
-    "direction": 329,
-    "is_weekend": true
-  },
-  {
-    "id": 646,
-    "cgm_id": "A201",
-    "direction": 419,
-    "is_weekend": true
-  },
-  {
-    "id": 647,
-    "cgm_id": "A201",
-    "direction": 420,
-    "is_weekend": true
-  },
-  {
-    "id": 648,
-    "cgm_id": "A275",
+    "cgm_id": "A87",
     "direction": 421,
     "is_weekend": true
   },
   {
-    "id": 649,
-    "cgm_id": "A275",
+    "id": 645,
+    "cgm_id": "A87",
     "direction": 422,
     "is_weekend": true
   },
   {
+    "id": 646,
+    "cgm_id": "A45",
+    "direction": 420,
+    "is_weekend": true
+  },
+  {
+    "id": 647,
+    "cgm_id": "A45",
+    "direction": 419,
+    "is_weekend": true
+  },
+  {
+    "id": 648,
+    "cgm_id": "A42",
+    "direction": 334,
+    "is_weekend": true
+  },
+  {
+    "id": 649,
+    "cgm_id": "A42",
+    "direction": 333,
+    "is_weekend": true
+  },
+  {
     "id": 650,
-    "cgm_id": "A8",
+    "cgm_id": "A201",
     "direction": 423,
     "is_weekend": true
   },
   {
     "id": 651,
-    "cgm_id": "A8",
+    "cgm_id": "A201",
     "direction": 424,
     "is_weekend": true
   },
   {
     "id": 652,
     "cgm_id": "A275",
-    "direction": 422,
-    "is_weekend": false
-  },
-  {
-    "id": 653,
-    "cgm_id": "A275",
-    "direction": 421,
-    "is_weekend": false
-  },
-  {
-    "id": 656,
-    "cgm_id": "A43",
-    "direction": 399,
-    "is_weekend": false
-  },
-  {
-    "id": 657,
-    "cgm_id": "A43",
-    "direction": 398,
-    "is_weekend": false
-  },
-  {
-    "id": 658,
-    "cgm_id": "A87",
-    "direction": 417,
-    "is_weekend": false
-  },
-  {
-    "id": 659,
-    "cgm_id": "A87",
-    "direction": 418,
-    "is_weekend": false
-  },
-  {
-    "id": 661,
-    "cgm_id": "TB41",
     "direction": 425,
     "is_weekend": true
   },
   {
-    "id": 662,
-    "cgm_id": "A85",
-    "direction": 405,
-    "is_weekend": false
+    "id": 653,
+    "cgm_id": "A275",
+    "direction": 426,
+    "is_weekend": true
   },
   {
-    "id": 663,
-    "cgm_id": "A85",
-    "direction": 404,
-    "is_weekend": false
+    "id": 654,
+    "cgm_id": "A8",
+    "direction": 427,
+    "is_weekend": true
   },
   {
-    "id": 664,
-    "cgm_id": "A44",
+    "id": 655,
+    "cgm_id": "A8",
+    "direction": 428,
+    "is_weekend": true
+  },
+  {
+    "id": 656,
+    "cgm_id": "A275",
     "direction": 426,
     "is_weekend": false
   },
   {
+    "id": 657,
+    "cgm_id": "A275",
+    "direction": 425,
+    "is_weekend": false
+  },
+  {
+    "id": 660,
+    "cgm_id": "A43",
+    "direction": 403,
+    "is_weekend": false
+  },
+  {
+    "id": 661,
+    "cgm_id": "A43",
+    "direction": 402,
+    "is_weekend": false
+  },
+  {
+    "id": 662,
+    "cgm_id": "A87",
+    "direction": 421,
+    "is_weekend": false
+  },
+  {
+    "id": 663,
+    "cgm_id": "A87",
+    "direction": 422,
+    "is_weekend": false
+  },
+  {
     "id": 665,
+    "cgm_id": "TB41",
+    "direction": 429,
+    "is_weekend": true
+  },
+  {
+    "id": 666,
+    "cgm_id": "A85",
+    "direction": 409,
+    "is_weekend": false
+  },
+  {
+    "id": 667,
+    "cgm_id": "A85",
+    "direction": 408,
+    "is_weekend": false
+  },
+  {
+    "id": 668,
     "cgm_id": "A44",
-    "direction": 427,
+    "direction": 430,
     "is_weekend": false
   },
   {
-    "id": 670,
+    "id": 669,
+    "cgm_id": "A44",
+    "direction": 431,
+    "is_weekend": false
+  },
+  {
+    "id": 672,
     "cgm_id": "TM50",
-    "direction": 429,
+    "direction": 293,
     "is_weekend": true
   },
   {
-    "id": 671,
+    "id": 673,
     "cgm_id": "TM50",
-    "direction": 428,
+    "direction": 295,
     "is_weekend": true
-  },
-  {
-    "id": 674,
-    "cgm_id": "TM50",
-    "direction": 428,
-    "is_weekend": false
-  },
-  {
-    "id": 675,
-    "cgm_id": "TM50",
-    "direction": 429,
-    "is_weekend": false
   },
   {
     "id": 677,
@@ -2642,7 +2642,7 @@
   {
     "id": 685,
     "cgm_id": "TM40",
-    "direction": 357,
+    "direction": 361,
     "is_weekend": true
   },
   {
@@ -2672,19 +2672,19 @@
   {
     "id": 692,
     "cgm_id": "A201",
-    "direction": 420,
+    "direction": 424,
     "is_weekend": false
   },
   {
     "id": 693,
     "cgm_id": "A201",
-    "direction": 419,
+    "direction": 423,
     "is_weekend": false
   },
   {
     "id": 694,
     "cgm_id": "TM40",
-    "direction": 355,
+    "direction": 359,
     "is_weekend": true
   },
   {
@@ -2738,7 +2738,7 @@
   {
     "id": 713,
     "cgm_id": "A52",
-    "direction": 388,
+    "direction": 392,
     "is_weekend": false
   },
   {
@@ -2768,31 +2768,31 @@
   {
     "id": 720,
     "cgm_id": "A52",
-    "direction": 389,
+    "direction": 393,
     "is_weekend": false
   },
   {
     "id": 721,
     "cgm_id": "A44",
-    "direction": 426,
+    "direction": 430,
     "is_weekend": true
   },
   {
     "id": 722,
     "cgm_id": "A44",
-    "direction": 427,
+    "direction": 431,
     "is_weekend": true
   },
   {
     "id": 723,
     "cgm_id": "A8",
-    "direction": 423,
+    "direction": 427,
     "is_weekend": false
   },
   {
     "id": 724,
     "cgm_id": "A8",
-    "direction": 424,
+    "direction": 428,
     "is_weekend": false
   },
   {
@@ -2810,13 +2810,13 @@
   {
     "id": 727,
     "cgm_id": "A26",
-    "direction": 379,
+    "direction": 383,
     "is_weekend": false
   },
   {
     "id": 728,
     "cgm_id": "A26",
-    "direction": 348,
+    "direction": 352,
     "is_weekend": false
   },
   {
@@ -2990,7 +2990,7 @@
   {
     "id": 767,
     "cgm_id": "TM28",
-    "direction": 331,
+    "direction": 335,
     "is_weekend": true
   },
   {
@@ -3002,7 +3002,7 @@
   {
     "id": 772,
     "cgm_id": "TM28",
-    "direction": 332,
+    "direction": 336,
     "is_weekend": true
   },
   {
@@ -3056,7 +3056,7 @@
   {
     "id": 789,
     "cgm_id": "TM23",
-    "direction": 325,
+    "direction": 329,
     "is_weekend": false
   },
   {
@@ -3068,7 +3068,7 @@
   {
     "id": 791,
     "cgm_id": "TB35",
-    "direction": 351,
+    "direction": 355,
     "is_weekend": true
   },
   {
@@ -3080,7 +3080,7 @@
   {
     "id": 796,
     "cgm_id": "TB35",
-    "direction": 352,
+    "direction": 356,
     "is_weekend": true
   },
   {
@@ -3145,68 +3145,68 @@
   },
   {
     "id": 815,
-    "cgm_id": "TM58",
-    "direction": 487,
-    "is_weekend": true
-  },
-  {
-    "id": 816,
     "cgm_id": "A2",
     "direction": 471,
     "is_weekend": true
   },
   {
-    "id": 817,
+    "id": 816,
     "cgm_id": "A2",
     "direction": 472,
     "is_weekend": true
   },
   {
-    "id": 821,
+    "id": 820,
     "cgm_id": "A78",
-    "direction": 491,
+    "direction": 490,
     "is_weekend": false
+  },
+  {
+    "id": 822,
+    "cgm_id": "A78",
+    "direction": 490,
+    "is_weekend": true
   },
   {
     "id": 823,
     "cgm_id": "A78",
-    "direction": 491,
-    "is_weekend": true
+    "direction": 488,
+    "is_weekend": false
   },
   {
     "id": 824,
     "cgm_id": "A78",
-    "direction": 489,
-    "is_weekend": false
+    "direction": 488,
+    "is_weekend": true
   },
   {
-    "id": 825,
+    "id": 827,
     "cgm_id": "A78",
-    "direction": 489,
-    "is_weekend": true
+    "direction": 492,
+    "is_weekend": false
   },
   {
     "id": 828,
     "cgm_id": "A78",
     "direction": 493,
-    "is_weekend": false
+    "is_weekend": true
   },
   {
     "id": 829,
     "cgm_id": "A78",
-    "direction": 494,
+    "direction": 492,
     "is_weekend": true
   },
   {
     "id": 830,
     "cgm_id": "A78",
     "direction": 493,
-    "is_weekend": true
+    "is_weekend": false
   },
   {
-    "id": 831,
-    "cgm_id": "A78",
-    "direction": 494,
+    "id": 832,
+    "cgm_id": "A251",
+    "direction": 495,
     "is_weekend": false
   },
   {
@@ -3218,68 +3218,68 @@
   {
     "id": 834,
     "cgm_id": "A251",
-    "direction": 497,
+    "direction": 494,
     "is_weekend": false
   },
   {
-    "id": 835,
-    "cgm_id": "A251",
-    "direction": 495,
-    "is_weekend": false
-  },
-  {
-    "id": 838,
+    "id": 837,
     "cgm_id": "A3",
     "direction": 450,
     "is_weekend": true
   },
   {
-    "id": 839,
+    "id": 838,
     "cgm_id": "A3",
     "direction": 449,
     "is_weekend": true
   },
   {
-    "id": 840,
+    "id": 839,
     "cgm_id": "A3",
     "direction": 452,
     "is_weekend": true
   },
   {
-    "id": 841,
+    "id": 840,
     "cgm_id": "A3",
     "direction": 451,
     "is_weekend": true
   },
   {
-    "id": 842,
+    "id": 841,
     "cgm_id": "A25",
     "direction": 16,
     "is_weekend": false
   },
   {
-    "id": 843,
+    "id": 842,
     "cgm_id": "A25",
     "direction": 15,
     "is_weekend": false
   },
   {
-    "id": 845,
+    "id": 844,
     "cgm_id": "A25",
     "direction": 13,
     "is_weekend": false
   },
   {
-    "id": 846,
+    "id": 845,
     "cgm_id": "A25",
     "direction": 12,
     "is_weekend": false
   },
   {
-    "id": 847,
+    "id": 846,
     "cgm_id": "A25",
     "direction": 20,
     "is_weekend": false
+  },
+  {
+    "id": 847,
+    "cgm_id": "A266",
+    "direction": 499,
+    "is_weekend": true
   },
   {
     "id": 848,
@@ -3288,100 +3288,100 @@
     "is_weekend": true
   },
   {
-    "id": 849,
-    "cgm_id": "A266",
-    "direction": 501,
-    "is_weekend": true
-  },
-  {
-    "id": 851,
+    "id": 850,
     "cgm_id": "A7",
     "direction": 153,
     "is_weekend": false
   },
   {
-    "id": 852,
+    "id": 851,
     "cgm_id": "A7",
     "direction": 152,
     "is_weekend": false
   },
   {
-    "id": 855,
-    "cgm_id": "TB10",
-    "direction": 503,
-    "is_weekend": true
-  },
-  {
-    "id": 857,
+    "id": 854,
     "cgm_id": "TB10",
     "direction": 502,
     "is_weekend": true
   },
   {
-    "id": 858,
+    "id": 856,
+    "cgm_id": "TB10",
+    "direction": 501,
+    "is_weekend": true
+  },
+  {
+    "id": 857,
     "cgm_id": "TB32",
-    "direction": 507,
+    "direction": 506,
+    "is_weekend": true
+  },
+  {
+    "id": 860,
+    "cgm_id": "TB32",
+    "direction": 509,
     "is_weekend": true
   },
   {
     "id": 861,
     "cgm_id": "TB32",
-    "direction": 510,
+    "direction": 507,
     "is_weekend": true
   },
   {
-    "id": 862,
-    "cgm_id": "TB32",
-    "direction": 508,
-    "is_weekend": true
-  },
-  {
-    "id": 865,
-    "cgm_id": "TB10",
-    "direction": 503,
-    "is_weekend": false
-  },
-  {
-    "id": 866,
-    "cgm_id": "A61",
-    "direction": 512,
-    "is_weekend": true
-  },
-  {
-    "id": 867,
+    "id": 864,
     "cgm_id": "TB10",
     "direction": 502,
     "is_weekend": false
   },
   {
-    "id": 871,
-    "cgm_id": "TB32",
-    "direction": 508,
+    "id": 865,
+    "cgm_id": "A61",
+    "direction": 511,
+    "is_weekend": true
+  },
+  {
+    "id": 866,
+    "cgm_id": "TB10",
+    "direction": 501,
     "is_weekend": false
   },
   {
-    "id": 872,
+    "id": 870,
     "cgm_id": "TB32",
     "direction": 507,
     "is_weekend": false
   },
   {
-    "id": 873,
+    "id": 871,
     "cgm_id": "TB32",
-    "direction": 510,
+    "direction": 506,
     "is_weekend": false
   },
   {
-    "id": 878,
+    "id": 872,
+    "cgm_id": "TB32",
+    "direction": 509,
+    "is_weekend": false
+  },
+  {
+    "id": 877,
     "cgm_id": "TB7",
     "direction": 239,
     "is_weekend": true
   },
   {
-    "id": 879,
+    "id": 878,
     "cgm_id": "TB7",
     "direction": 237,
     "is_weekend": true
+  },
+  {
+    "id": 880,
+    "cgm_id": "A254",
+    "direction": 514,
+    "is_weekend": false
   },
   {
     "id": 881,
@@ -3397,188 +3397,188 @@
   },
   {
     "id": 883,
-    "cgm_id": "A254",
-    "direction": 517,
-    "is_weekend": false
-  },
-  {
-    "id": 884,
     "cgm_id": "TB36",
     "direction": 467,
     "is_weekend": false
   },
   {
-    "id": 885,
+    "id": 884,
     "cgm_id": "TB36",
     "direction": 466,
     "is_weekend": false
   },
   {
-    "id": 886,
+    "id": 885,
     "cgm_id": "A13",
     "direction": 203,
     "is_weekend": false
   },
   {
-    "id": 887,
+    "id": 886,
     "cgm_id": "A13",
     "direction": 204,
     "is_weekend": false
   },
   {
-    "id": 888,
+    "id": 887,
     "cgm_id": "A109",
     "direction": 76,
     "is_weekend": false
   },
   {
-    "id": 889,
+    "id": 888,
     "cgm_id": "A109",
     "direction": 77,
     "is_weekend": false
   },
   {
-    "id": 890,
+    "id": 889,
     "cgm_id": "TB43",
     "direction": 56,
     "is_weekend": false
   },
   {
-    "id": 891,
+    "id": 890,
     "cgm_id": "TB43",
     "direction": 57,
     "is_weekend": false
   },
   {
-    "id": 895,
+    "id": 894,
     "cgm_id": "A77",
     "direction": 482,
     "is_weekend": true
   },
   {
-    "id": 897,
+    "id": 896,
     "cgm_id": "A77",
     "direction": 484,
     "is_weekend": true
   },
   {
-    "id": 900,
+    "id": 899,
     "cgm_id": "A9",
     "direction": 10,
     "is_weekend": false
   },
   {
-    "id": 902,
+    "id": 901,
     "cgm_id": "A9",
     "direction": 193,
     "is_weekend": false
   },
   {
-    "id": 904,
+    "id": 903,
     "cgm_id": "A200",
-    "direction": 395,
+    "direction": 399,
+    "is_weekend": true
+  },
+  {
+    "id": 905,
+    "cgm_id": "A200",
+    "direction": 398,
     "is_weekend": true
   },
   {
     "id": 906,
-    "cgm_id": "A200",
-    "direction": 394,
-    "is_weekend": true
-  },
-  {
-    "id": 907,
     "cgm_id": "A193",
     "direction": 156,
     "is_weekend": true
   },
   {
-    "id": 908,
+    "id": 907,
     "cgm_id": "A193",
     "direction": 157,
     "is_weekend": true
   },
   {
-    "id": 909,
+    "id": 908,
     "cgm_id": "M3",
     "direction": 115,
     "is_weekend": false
   },
   {
-    "id": 911,
+    "id": 910,
     "cgm_id": "A195",
     "direction": 94,
     "is_weekend": true
   },
   {
-    "id": 912,
+    "id": 911,
     "cgm_id": "A195",
     "direction": 95,
     "is_weekend": true
   },
   {
-    "id": 914,
+    "id": 913,
     "cgm_id": "A28",
-    "direction": 308,
+    "direction": 312,
+    "is_weekend": true
+  },
+  {
+    "id": 915,
+    "cgm_id": "A28",
+    "direction": 311,
     "is_weekend": true
   },
   {
     "id": 916,
-    "cgm_id": "A28",
-    "direction": 307,
-    "is_weekend": true
-  },
-  {
-    "id": 917,
     "cgm_id": "A58",
     "direction": 18,
     "is_weekend": true
   },
   {
-    "id": 918,
+    "id": 917,
     "cgm_id": "A58",
     "direction": 17,
     "is_weekend": true
   },
   {
-    "id": 919,
+    "id": 918,
     "cgm_id": "A58",
     "direction": 34,
     "is_weekend": true
   },
   {
-    "id": 921,
+    "id": 920,
     "cgm_id": "TB8",
     "direction": 123,
     "is_weekend": false
   },
   {
-    "id": 922,
+    "id": 921,
     "cgm_id": "TB8",
     "direction": 128,
     "is_weekend": false
   },
   {
-    "id": 923,
+    "id": 922,
     "cgm_id": "M3",
     "direction": 182,
     "is_weekend": false
   },
   {
-    "id": 928,
+    "id": 927,
     "cgm_id": "TB9",
     "direction": 161,
     "is_weekend": false
   },
   {
-    "id": 929,
+    "id": 928,
     "cgm_id": "TB9",
     "direction": 160,
     "is_weekend": false
   },
   {
+    "id": 931,
+    "cgm_id": "TB3",
+    "direction": 377,
+    "is_weekend": false
+  },
+  {
     "id": 932,
     "cgm_id": "TB3",
-    "direction": 373,
+    "direction": 382,
     "is_weekend": false
   },
   {
@@ -3588,39 +3588,33 @@
     "is_weekend": false
   },
   {
-    "id": 934,
-    "cgm_id": "TB3",
-    "direction": 374,
-    "is_weekend": false
-  },
-  {
-    "id": 936,
+    "id": 935,
     "cgm_id": "M4",
     "direction": 234,
     "is_weekend": false
   },
   {
-    "id": 939,
+    "id": 938,
     "cgm_id": "M4",
     "direction": 233,
     "is_weekend": false
   },
   {
-    "id": 941,
+    "id": 940,
     "cgm_id": "M1",
     "direction": 235,
     "is_weekend": false
   },
   {
-    "id": 942,
+    "id": 941,
     "cgm_id": "A225",
-    "direction": 520,
+    "direction": 519,
     "is_weekend": false
   },
   {
-    "id": 943,
+    "id": 942,
     "cgm_id": "A225",
-    "direction": 520,
+    "direction": 519,
     "is_weekend": true
   }
 ]
