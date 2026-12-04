@@ -6519,7 +6519,7 @@
     ],
     "names": {
       "bg": "бул. Княгиня Мария Луиза",
-      "en": "Knyginya Maria Luiza Blvd"
+      "en": "Knyaginya Maria Luiza Blvd"
     },
     "local_ref": "4",
     "metro_ref": "I"
@@ -9668,7 +9668,7 @@
     ],
     "names": {
       "bg": "бул. Княгиня Мария Луиза",
-      "en": "Knyginya Maria Luiza Blvd"
+      "en": "Knyaginya Maria Luiza Blvd"
     },
     "local_ref": "3",
     "metro_ref": "J"
@@ -32211,17 +32211,6 @@
     "names": {
       "bg": "УЛ. 507 - ВРЕМЕННА",
       "en": "UL. 507 - VREMENNA"
-    }
-  },
-  {
-    "code": "6841",
-    "coords": [
-      42.71195,
-      23.31754
-    ],
-    "names": {
-      "bg": "БУЛ. КН. МАРИЯ ЛУИЗА",
-      "en": "BUL. KN. MARIYA LUIZA"
     }
   },
   {
