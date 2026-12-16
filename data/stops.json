@@ -32203,6 +32203,28 @@
     }
   },
   {
+    "code": "6497",
+    "coords": [
+      42.69777,
+      23.325
+    ],
+    "names": {
+      "bg": "ПЛОЩАД НЕЗАВИСИМОСТ - ВРЕМЕННА",
+      "en": "PLOSHTAD NEZAVISIMOST - VREMENNA"
+    }
+  },
+  {
+    "code": "6498",
+    "coords": [
+      42.69772,
+      23.32475
+    ],
+    "names": {
+      "bg": "ПЛОЩАД НЕЗАВИСИМОСТ",
+      "en": "PLOSHTAD NEZAVISIMOST"
+    }
+  },
+  {
     "code": "2445",
     "coords": [
       42.74127,
@@ -32211,6 +32233,17 @@
     "names": {
       "bg": "МЕТРОСТАНЦИЯ ОБЕЛЯ",
       "en": "METROSTANTSIYA OBELYA"
+    }
+  },
+  {
+    "code": "6496",
+    "coords": [
+      42.69768,
+      23.32512
+    ],
+    "names": {
+      "bg": "Пл. Независимост",
+      "en": "Pl. Nezavisimost"
     }
   },
   {
@@ -32233,6 +32266,17 @@
     "names": {
       "bg": "АВТОСТАНЦИЯ ГЕО МИЛЕВ",
       "en": "AVTOSTANTSIYA GEO MILEV"
+    }
+  },
+  {
+    "code": "6495",
+    "coords": [
+      42.69769,
+      23.32545
+    ],
+    "names": {
+      "bg": "ПЛОЩАД НЕЗАВИСИМОСТ - ВРЕМЕННА",
+      "en": "PLOSHTAD NEZAVISIMOST - VREMENNA"
     }
   }
 ]
