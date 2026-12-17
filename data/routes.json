@@ -10,48 +10,18 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A77",
-    "route_ref": "67",
+    "cgm_id": "A57",
+    "route_ref": "94",
     "type": "bus"
+  },
+  {
+    "cgm_id": "TB3",
+    "route_ref": "5",
+    "type": "trolley"
   },
   {
     "cgm_id": "A79",
     "route_ref": "70",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TB8",
-    "route_ref": "9",
-    "type": "trolley"
-  },
-  {
-    "cgm_id": "TB39",
-    "route_ref": "73",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A61",
-    "route_ref": "61",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A268",
-    "route_ref": "180",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A87",
-    "route_ref": "305",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A262",
-    "route_ref": "46",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A65",
-    "route_ref": "103",
     "type": "bus"
   },
   {
@@ -60,9 +30,39 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TB3",
-    "route_ref": "5",
-    "type": "trolley"
+    "cgm_id": "A61",
+    "route_ref": "61",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A2",
+    "route_ref": "9",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TM33",
+    "route_ref": "12",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "A268",
+    "route_ref": "180",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A78",
+    "route_ref": "69",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A275",
+    "route_ref": "115",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TB39",
+    "route_ref": "73",
+    "type": "bus"
   },
   {
     "cgm_id": "A35",
@@ -75,11 +75,6 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A270",
-    "route_ref": "183",
-    "type": "bus"
-  },
-  {
     "cgm_id": "M3",
     "route_ref": "M3",
     "type": "metro",
@@ -87,33 +82,8 @@
     "bg_color": "39B54A"
   },
   {
-    "cgm_id": "A57",
-    "route_ref": "94",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A7",
     "route_ref": "65",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A78",
-    "route_ref": "69",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TM33",
-    "route_ref": "12",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "TM30",
-    "route_ref": "7",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A264",
-    "route_ref": "97",
     "type": "bus"
   },
   {
@@ -122,18 +92,28 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A2",
-    "route_ref": "9",
+    "cgm_id": "A270",
+    "route_ref": "183",
     "type": "bus"
   },
   {
-    "cgm_id": "A275",
-    "route_ref": "115",
+    "cgm_id": "TB36",
+    "route_ref": "74",
     "type": "bus"
   },
   {
-    "cgm_id": "A209",
-    "route_ref": "112",
+    "cgm_id": "A264",
+    "route_ref": "97",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A262",
+    "route_ref": "46",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A77",
+    "route_ref": "67",
     "type": "bus"
   },
   {
@@ -142,8 +122,18 @@
     "type": "tram"
   },
   {
-    "cgm_id": "A90",
-    "route_ref": "413",
+    "cgm_id": "TM25",
+    "route_ref": "5",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "A209",
+    "route_ref": "112",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A220",
+    "route_ref": "184",
     "type": "bus"
   },
   {
@@ -152,9 +142,14 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A37",
-    "route_ref": "120",
-    "type": "bus"
+    "cgm_id": "TM27",
+    "route_ref": "1",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "TB32",
+    "route_ref": "3",
+    "type": "trolley"
   },
   {
     "cgm_id": "A225",
@@ -172,24 +167,9 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TM25",
-    "route_ref": "5",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "TM27",
-    "route_ref": "1",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A220",
-    "route_ref": "184",
+    "cgm_id": "A90",
+    "route_ref": "413",
     "type": "bus"
-  },
-  {
-    "cgm_id": "TB32",
-    "route_ref": "3",
-    "type": "trolley"
   },
   {
     "cgm_id": "A267",
@@ -197,8 +177,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TB36",
-    "route_ref": "74",
+    "cgm_id": "A37",
+    "route_ref": "120",
     "type": "bus"
   },
   {
@@ -207,19 +187,26 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A276",
-    "route_ref": "191",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A3",
     "route_ref": "111",
     "type": "bus"
   },
   {
-    "cgm_id": "TM32",
-    "route_ref": "6",
-    "type": "tram"
+    "cgm_id": "A276",
+    "route_ref": "191",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "M2",
+    "route_ref": "M2",
+    "type": "metro",
+    "text_color": "FFFFFF",
+    "bg_color": "1C75BC"
+  },
+  {
+    "cgm_id": "A108",
+    "route_ref": "260",
+    "type": "bus"
   },
   {
     "cgm_id": "A167",
@@ -237,23 +224,33 @@
     "type": "bus"
   },
   {
+    "cgm_id": "A13",
+    "route_ref": "31",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TM51",
+    "route_ref": "4",
+    "type": "tram"
+  },
+  {
     "cgm_id": "TB6",
     "route_ref": "6",
     "type": "trolley"
   },
   {
-    "cgm_id": "TM24",
-    "route_ref": "10",
+    "cgm_id": "TM32",
+    "route_ref": "6",
     "type": "tram"
+  },
+  {
+    "cgm_id": "A48",
+    "route_ref": "26",
+    "type": "bus"
   },
   {
     "cgm_id": "A84",
     "route_ref": "204",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A13",
-    "route_ref": "31",
     "type": "bus"
   },
   {
@@ -272,14 +269,9 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TM51",
-    "route_ref": "4",
+    "cgm_id": "TM24",
+    "route_ref": "10",
     "type": "tram"
-  },
-  {
-    "cgm_id": "A48",
-    "route_ref": "26",
-    "type": "bus"
   },
   {
     "cgm_id": "TM50",
@@ -292,26 +284,29 @@
     "type": "trolley"
   },
   {
-    "cgm_id": "A200",
-    "route_ref": "314",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A278",
     "route_ref": "192",
     "type": "bus"
   },
   {
-    "cgm_id": "A108",
-    "route_ref": "260",
+    "cgm_id": "TB8",
+    "route_ref": "9",
+    "type": "trolley"
+  },
+  {
+    "cgm_id": "A87",
+    "route_ref": "305",
     "type": "bus"
   },
   {
-    "cgm_id": "M2",
-    "route_ref": "M2",
-    "type": "metro",
-    "text_color": "FFFFFF",
-    "bg_color": "1C75BC"
+    "cgm_id": "A200",
+    "route_ref": "314",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TM30",
+    "route_ref": "7",
+    "type": "tram"
   },
   {
     "cgm_id": "A45",
@@ -319,8 +314,28 @@
     "type": "bus"
   },
   {
+    "cgm_id": "TB10",
+    "route_ref": "1",
+    "type": "trolley"
+  },
+  {
+    "cgm_id": "A9",
+    "route_ref": "83",
+    "type": "bus"
+  },
+  {
     "cgm_id": "A242",
     "route_ref": "У1",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A54",
+    "route_ref": "82",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A22",
+    "route_ref": "56",
     "type": "bus"
   },
   {
@@ -331,8 +346,38 @@
     "bg_color": "FFDE17"
   },
   {
+    "cgm_id": "A227",
+    "route_ref": "N4",
+    "type": "bus"
+  },
+  {
     "cgm_id": "TB24",
     "route_ref": "123",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A8",
+    "route_ref": "77",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A105",
+    "route_ref": "59",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TB43",
+    "route_ref": "288",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TB46",
+    "route_ref": "186",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A56",
+    "route_ref": "86",
     "type": "bus"
   },
   {
@@ -346,8 +391,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A9",
-    "route_ref": "83",
+    "cgm_id": "A44",
+    "route_ref": "101",
     "type": "bus"
   },
   {
@@ -356,28 +401,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A22",
-    "route_ref": "56",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A105",
-    "route_ref": "59",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A227",
-    "route_ref": "N4",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TB10",
-    "route_ref": "1",
-    "type": "trolley"
-  },
-  {
-    "cgm_id": "A44",
-    "route_ref": "101",
+    "cgm_id": "A65",
+    "route_ref": "103",
     "type": "bus"
   },
   {
@@ -386,28 +411,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A54",
-    "route_ref": "82",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TB43",
-    "route_ref": "288",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A31",
     "route_ref": "44",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A56",
-    "route_ref": "86",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TB46",
-    "route_ref": "186",
     "type": "bus"
   },
   {
@@ -416,23 +421,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A8",
-    "route_ref": "77",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A253",
     "route_ref": "802",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TM34",
-    "route_ref": "18",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A24",
-    "route_ref": "58",
     "type": "bus"
   },
   {
@@ -441,8 +431,13 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A277",
-    "route_ref": "190",
+    "cgm_id": "TM55",
+    "route_ref": "27",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "A27",
+    "route_ref": "81",
     "type": "bus"
   },
   {
@@ -451,13 +446,13 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A252",
-    "route_ref": "X9",
-    "type": "bus"
+    "cgm_id": "TM40",
+    "route_ref": "15",
+    "type": "tram"
   },
   {
-    "cgm_id": "TM55",
-    "route_ref": "27",
+    "cgm_id": "TM22",
+    "route_ref": "22",
     "type": "tram"
   },
   {
@@ -481,18 +476,8 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TM22",
-    "route_ref": "22",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A41",
-    "route_ref": "18",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A217",
-    "route_ref": "304",
+    "cgm_id": "A252",
+    "route_ref": "X9",
     "type": "bus"
   },
   {
@@ -501,78 +486,38 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TM40",
-    "route_ref": "15",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A27",
-    "route_ref": "81",
-    "type": "bus"
-  },
-  {
     "cgm_id": "TM29",
     "route_ref": "11",
     "type": "tram"
   },
   {
-    "cgm_id": "TM28",
-    "route_ref": "3",
+    "cgm_id": "A24",
+    "route_ref": "58",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A217",
+    "route_ref": "304",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TM34",
+    "route_ref": "18",
     "type": "tram"
   },
   {
-    "cgm_id": "A55",
-    "route_ref": "85",
+    "cgm_id": "A277",
+    "route_ref": "190",
     "type": "bus"
   },
   {
-    "cgm_id": "A98",
-    "route_ref": "54",
+    "cgm_id": "A41",
+    "route_ref": "18",
     "type": "bus"
   },
   {
-    "cgm_id": "TB7",
-    "route_ref": "7",
-    "type": "trolley"
-  },
-  {
-    "cgm_id": "A28",
-    "route_ref": "98",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A271",
-    "route_ref": "187",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A25",
-    "route_ref": "63",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TB9",
-    "route_ref": "2",
-    "type": "trolley"
-  },
-  {
-    "cgm_id": "A36",
-    "route_ref": "119",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A103",
-    "route_ref": "150",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TM23",
-    "route_ref": "8",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A100",
-    "route_ref": "404",
+    "cgm_id": "A243",
+    "route_ref": "У2",
     "type": "bus"
   },
   {
@@ -581,18 +526,43 @@
     "type": "bus"
   },
   {
-    "cgm_id": "TB4",
-    "route_ref": "8",
-    "type": "trolley"
-  },
-  {
-    "cgm_id": "A243",
-    "route_ref": "У2",
+    "cgm_id": "A29",
+    "route_ref": "107",
     "type": "bus"
   },
   {
-    "cgm_id": "A29",
-    "route_ref": "107",
+    "cgm_id": "TB9",
+    "route_ref": "2",
+    "type": "trolley"
+  },
+  {
+    "cgm_id": "A100",
+    "route_ref": "404",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A28",
+    "route_ref": "98",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A103",
+    "route_ref": "150",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A25",
+    "route_ref": "63",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TB7",
+    "route_ref": "7",
+    "type": "trolley"
+  },
+  {
+    "cgm_id": "A98",
+    "route_ref": "54",
     "type": "bus"
   },
   {
@@ -601,8 +571,43 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A224",
-    "route_ref": "N1",
+    "cgm_id": "TM23",
+    "route_ref": "8",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "TM28",
+    "route_ref": "3",
+    "type": "tram"
+  },
+  {
+    "cgm_id": "A271",
+    "route_ref": "187",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TB4",
+    "route_ref": "8",
+    "type": "trolley"
+  },
+  {
+    "cgm_id": "A55",
+    "route_ref": "85",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A36",
+    "route_ref": "119",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A46",
+    "route_ref": "24",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A85",
+    "route_ref": "213",
     "type": "bus"
   },
   {
@@ -611,13 +616,18 @@
     "type": "tram"
   },
   {
-    "cgm_id": "A85",
-    "route_ref": "213",
+    "cgm_id": "TB41",
+    "route_ref": "801",
     "type": "bus"
   },
   {
-    "cgm_id": "A193",
-    "route_ref": "47",
+    "cgm_id": "A109",
+    "route_ref": "30",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A224",
+    "route_ref": "N1",
     "type": "bus"
   },
   {
@@ -626,8 +636,15 @@
     "type": "bus"
   },
   {
-    "cgm_id": "A106",
-    "route_ref": "68",
+    "cgm_id": "M1",
+    "route_ref": "M1",
+    "type": "metro",
+    "text_color": "FFFFFF",
+    "bg_color": "EB2227"
+  },
+  {
+    "cgm_id": "A52",
+    "route_ref": "78",
     "type": "bus"
   },
   {
@@ -641,50 +658,8 @@
     "type": "trolley"
   },
   {
-    "cgm_id": "A46",
-    "route_ref": "24",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "M1",
-    "route_ref": "M1",
-    "type": "metro",
-    "text_color": "FFFFFF",
-    "bg_color": "EB2227"
-  },
-  {
-    "cgm_id": "TB41",
-    "route_ref": "801",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "TM56",
-    "route_ref": "21",
-    "type": "tram"
-  },
-  {
-    "cgm_id": "A254",
-    "route_ref": "803",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A52",
-    "route_ref": "78",
-    "type": "bus"
-  },
-  {
     "cgm_id": "A59",
     "route_ref": "309",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A272",
-    "route_ref": "188",
-    "type": "bus"
-  },
-  {
-    "cgm_id": "A109",
-    "route_ref": "30",
     "type": "bus"
   },
   {
@@ -693,8 +668,33 @@
     "type": "bus"
   },
   {
+    "cgm_id": "A254",
+    "route_ref": "803",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A106",
+    "route_ref": "68",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "TM56",
+    "route_ref": "21",
+    "type": "tram"
+  },
+  {
     "cgm_id": "A43",
     "route_ref": "22",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A193",
+    "route_ref": "47",
+    "type": "bus"
+  },
+  {
+    "cgm_id": "A272",
+    "route_ref": "188",
     "type": "bus"
   },
   {
