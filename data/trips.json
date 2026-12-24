@@ -3631,50 +3631,38 @@
   },
   {
     "id": 957,
-    "cgm_id": "TM57",
-    "direction": 524,
-    "is_weekend": false
-  },
-  {
-    "id": 958,
-    "cgm_id": "TM57",
-    "direction": 525,
-    "is_weekend": false
-  },
-  {
-    "id": 959,
     "cgm_id": "A90",
     "direction": 22,
     "is_weekend": true
   },
   {
-    "id": 960,
+    "id": 958,
     "cgm_id": "A225",
-    "direction": 526,
+    "direction": 524,
     "is_weekend": false
   },
   {
-    "id": 961,
+    "id": 959,
     "cgm_id": "A225",
-    "direction": 526,
+    "direction": 524,
     "is_weekend": true
   },
   {
-    "id": 962,
+    "id": 960,
     "cgm_id": "A77",
     "direction": 493,
     "is_weekend": false
   },
   {
-    "id": 963,
+    "id": 961,
     "cgm_id": "A227",
-    "direction": 527,
+    "direction": 525,
     "is_weekend": false
   },
   {
-    "id": 964,
+    "id": 962,
     "cgm_id": "A227",
-    "direction": 528,
+    "direction": 526,
     "is_weekend": false
   }
 ]
