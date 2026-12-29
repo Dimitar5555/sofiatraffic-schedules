@@ -1,11 +1,11 @@
 {
   "app_version": "2026-05-15",
-  "retrieval_date": "2026-12-28",
+  "retrieval_date": "2026-12-29",
   "hashes": {
-    "directions": "feb45234526fc289cb63dfa1ed28b478e22f9c7e00f989aee15eac076d3abd80",
-    "routes": "b77c074f5f97f44022699560b16d44e216c4b9b124e51b3a681842d2f6247bd9",
+    "directions": "8fd5474999753a89e302a41b3721992687fe5c01b383a0b498d6ac67bfe5c70d",
+    "routes": "f2800304dc960e0c7bdf64b3d019db5063fa3db21f78a5cd959ce5b20f7e1a5c",
     "stops": "ddcbf2a522c9bb732118b0f250b3b9a32b7617ea0af892661ec5603eff3c4427",
-    "stop_times": "9ca5335a19137f4d3b8df3c88633d49a7e78b816d37ef1513eaa4b318ddc4863",
-    "trips": "67547cfad44da883d97c89377dae19a82b064981fbee2d8a633c6cb193d5ad2e"
+    "stop_times": "3c97bc569412a3db711760fb3878e78e04844af5ac934a6b2a0f4fad856063f4",
+    "trips": "b04757d8a7e17c099fcb6bf96abead4e619daa5cac1d9484dd208d34f362ac8c"
   }
 }
